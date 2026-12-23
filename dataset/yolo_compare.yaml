@@ -1,0 +1,7 @@
+path: D:/Documents/kursa4/dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['mobile_robot']

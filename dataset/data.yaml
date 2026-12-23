@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['mobile_robot']
+
+roboflow:
+  workspace: zakerman156zakerman123-gmail-com
+  project: mobile_robots
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/zakerman156zakerman123-gmail-com/mobile_robots/1

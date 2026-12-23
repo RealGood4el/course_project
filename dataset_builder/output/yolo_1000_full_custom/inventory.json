@@ -1,0 +1,231 @@
+{
+  "custom": {
+    "root": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\custom_dataset(main)",
+    "folders": {
+      ".": {
+        "images": 238,
+        "labels": 238,
+        "paired": 238,
+        "format": "yolo"
+      }
+    },
+    "indexed_candidates": 238
+  },
+  "robot_detection": {
+    "root": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\RobotDetection.v1i.yolov8",
+    "folders": {
+      "train": {
+        "images": 41,
+        "labels": 41,
+        "paired": 41,
+        "format": "yolo"
+      },
+      "valid": {
+        "images": 8,
+        "labels": 8,
+        "paired": 8,
+        "format": "yolo"
+      }
+    },
+    "indexed_candidates": 49
+  },
+  "robocup_msl": {
+    "root": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\Object-Detection-and-Datasets-yala\\Object-Detection-and-Datasets-yala\\Datasets",
+    "folders": {
+      "2019": {
+        "images": 698,
+        "database_records": 698,
+        "candidates": {
+          "yala": 678
+        },
+        "databases": [
+          "Other team.yala",
+          "Sydney.yala"
+        ]
+      },
+      "2022": {
+        "images": 248,
+        "database_records": 248,
+        "candidates": {
+          "yala": 222
+        },
+        "databases": [
+          "UTLN.yala"
+        ]
+      },
+      "2023": {
+        "images": 1897,
+        "database_records": 1535,
+        "candidates": {
+          "yala": 915
+        },
+        "databases": [
+          "Angle 2.yala",
+          "Bordeaux 1.yala",
+          "Bordeaux 2.yala",
+          "Bordeaux 3.yala",
+          "But.yala"
+        ]
+      },
+      "2024": {
+        "images": 858,
+        "database_records": 285,
+        "candidates": {
+          "yolo": 858
+        },
+        "databases": [
+          "Set1.lbldb",
+          "Set1.yala"
+        ]
+      },
+      "2025": {
+        "images": 801,
+        "database_records": 622,
+        "candidates": {
+          "yala": 352
+        },
+        "databases": [
+          "New building.yala",
+          "Terrain dehors_1.yala",
+          "Terrain dehors_2.yala",
+          "Terrain dehors_3.yala"
+        ]
+      },
+      "2026": {
+        "images": 744,
+        "database_records": 725,
+        "candidates": {
+          "yala": 162
+        },
+        "databases": [
+          "Incheon.yala",
+          "Univ.yala"
+        ]
+      },
+      "Frames": {
+        "images": 569,
+        "database_records": 559,
+        "candidates": {
+          "yala": 551
+        },
+        "databases": [
+          "Frames.yala"
+        ]
+      },
+      "NuBot": {
+        "images": 1454,
+        "database_records": 1451,
+        "candidates": {
+          "yala": 1451
+        },
+        "databases": [
+          "NuBot.yala"
+        ]
+      }
+    },
+    "indexed_candidates": 5189
+  },
+  "robomaster": {
+    "root": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\RoboMaster.v1-robov1.yolov8",
+    "folders": {
+      "train": {
+        "images": 16368,
+        "labels": 16368,
+        "paired": 16368,
+        "format": "yolo"
+      },
+      "valid": {
+        "images": 751,
+        "labels": 751,
+        "paired": 751,
+        "format": "yolo"
+      },
+      "test": {
+        "images": 376,
+        "labels": 376,
+        "paired": 376,
+        "format": "yolo"
+      }
+    },
+    "indexed_candidates": 17495
+  },
+  "roco_small": {
+    "root": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\ROCO_small.v2i.yolov8",
+    "folders": {
+      "train": {
+        "images": 5565,
+        "labels": 5565,
+        "paired": 5565,
+        "format": "yolo"
+      },
+      "valid": {
+        "images": 531,
+        "labels": 531,
+        "paired": 531,
+        "format": "yolo"
+      },
+      "test": {
+        "images": 266,
+        "labels": 266,
+        "paired": 266,
+        "format": "yolo"
+      }
+    },
+    "indexed_candidates": 6362
+  },
+  "oist": {
+    "root": "D:\\Downloads\\dataset-root",
+    "folders": {
+      ".": {
+        "images": 177,
+        "indexed_images": 177,
+        "annotations": 366,
+        "categories": {
+          "1": "puck",
+          "2": "robot-front",
+          "3": "robot-back"
+        },
+        "candidates": 177,
+        "format": "coco"
+      }
+    },
+    "indexed_candidates": 177
+  },
+  "negative": {
+    "root": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\Object-Detection-and-Datasets-yala\\Object-Detection-and-Datasets-yala\\Datasets",
+    "folders": {
+      "Background": {
+        "images": 119,
+        "database_records": 119,
+        "candidates": {
+          "negative": 119
+        },
+        "databases": [
+          "Background.yala"
+        ]
+      },
+      "Ballons": {
+        "images": 1424,
+        "database_records": 1311,
+        "candidates": {
+          "negative": 1423
+        },
+        "databases": [
+          "Ballons.yala"
+        ]
+      },
+      "Coco": {
+        "images": 6487,
+        "database_records": 6487,
+        "candidates": {
+          "negative": 6487
+        },
+        "databases": [
+          "humain ballon.yala",
+          "humain.yala"
+        ]
+      }
+    },
+    "indexed_candidates": 8029
+  }
+}

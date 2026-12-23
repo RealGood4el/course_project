@@ -1,0 +1,8 @@
+# Install a compatible PyTorch CPU/CUDA build first (see README).
+torch>=2.4
+numpy
+pandas
+Pillow
+matplotlib>=3.8
+optuna>=4,<6
+psutil

@@ -1,0 +1,56 @@
+{
+  "root": "D:\\Documents\\kursa4\\dataset",
+  "images_csv_sha256": "e2738f7564e5de1b786b171072ebfde4f0198b5214ac1897dd0de62af99d7380",
+  "annotations_csv_sha256": "8457bc5bc21e1cfa7f124b14fd39978e81df55d5581bc972716aaecc89291237",
+  "models": {
+    "D": {
+      "path": "D:\\Documents\\kursa4\\results\\D_exp43\\best_model.pth",
+      "score": 0.7,
+      "nms": 0.45,
+      "top_k_pre_nms": 100
+    },
+    "YOLO26n": {
+      "path": "D:\\Documents\\kursa4\\runs\\detect\\results\\yolo26n_scratch\\weights\\best.pt",
+      "score": 0.349,
+      "nms": 0.7,
+      "max_det_post_nms": 300,
+      "nms_head": "one-to-many"
+    }
+  },
+  "eval_device": "cuda",
+  "devices": [
+    "cuda",
+    "cpu"
+  ],
+  "threads": 6,
+  "ap_min_score": 0.001,
+  "ap_method": "101-point interpolated precision envelope; greedy score-descending one-to-one matching",
+  "ap_ious": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "operating_iou": 0.5,
+  "split_counts": {
+    "val": {
+      "images": 173,
+      "gt": 434
+    },
+    "test": {
+      "images": 86,
+      "gt": 246
+    }
+  },
+  "latency": "same deterministic validation images, batch 1, FP32, warmup; wall time starts before disk read, ends with CPU boxes/scores; YOLO forward from Results.speed; excludes metrics and drawing",
+  "note": "Different native candidate filters and NMS settings; AP is over retained candidates; no threshold tuning on test.",
+  "seed": 42,
+  "warmup": 5,
+  "benchmark_images": 30
+}

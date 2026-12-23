@@ -1,0 +1,354 @@
+{
+  "split": {
+    "test": {
+      "images": 100,
+      "negatives": 16,
+      "objects": 267,
+      "groups": 37
+    },
+    "train": {
+      "images": 700,
+      "negatives": 83,
+      "objects": 1390,
+      "groups": 206
+    },
+    "val": {
+      "images": 200,
+      "negatives": 36,
+      "objects": 475,
+      "groups": 88
+    }
+  },
+  "source": {
+    "custom": {
+      "images": 238,
+      "negatives": 0,
+      "objects": 299,
+      "groups": 173
+    },
+    "negative": {
+      "images": 135,
+      "negatives": 135,
+      "objects": 0,
+      "groups": 135
+    },
+    "oist": {
+      "images": 90,
+      "negatives": 0,
+      "objects": 90,
+      "groups": 1
+    },
+    "robocup_msl": {
+      "images": 280,
+      "negatives": 0,
+      "objects": 981,
+      "groups": 10
+    },
+    "robomaster": {
+      "images": 100,
+      "negatives": 0,
+      "objects": 100,
+      "groups": 4
+    },
+    "robot_detection": {
+      "images": 49,
+      "negatives": 0,
+      "objects": 49,
+      "groups": 1
+    },
+    "roco_small": {
+      "images": 108,
+      "negatives": 0,
+      "objects": 613,
+      "groups": 7
+    }
+  },
+  "source_by_split": {
+    "custom/test": {
+      "images": 25,
+      "negatives": 0,
+      "objects": 33,
+      "groups": 18
+    },
+    "custom/train": {
+      "images": 153,
+      "negatives": 0,
+      "objects": 185,
+      "groups": 108
+    },
+    "custom/val": {
+      "images": 60,
+      "negatives": 0,
+      "objects": 81,
+      "groups": 47
+    },
+    "negative/test": {
+      "images": 16,
+      "negatives": 16,
+      "objects": 0,
+      "groups": 16
+    },
+    "negative/train": {
+      "images": 83,
+      "negatives": 83,
+      "objects": 0,
+      "groups": 83
+    },
+    "negative/val": {
+      "images": 36,
+      "negatives": 36,
+      "objects": 0,
+      "groups": 36
+    },
+    "oist/train": {
+      "images": 90,
+      "negatives": 0,
+      "objects": 90,
+      "groups": 1
+    },
+    "robocup_msl/test": {
+      "images": 27,
+      "negatives": 0,
+      "objects": 127,
+      "groups": 1
+    },
+    "robocup_msl/train": {
+      "images": 196,
+      "negatives": 0,
+      "objects": 617,
+      "groups": 7
+    },
+    "robocup_msl/val": {
+      "images": 57,
+      "negatives": 0,
+      "objects": 237,
+      "groups": 2
+    },
+    "robomaster/test": {
+      "images": 18,
+      "negatives": 0,
+      "objects": 18,
+      "groups": 1
+    },
+    "robomaster/train": {
+      "images": 59,
+      "negatives": 0,
+      "objects": 59,
+      "groups": 2
+    },
+    "robomaster/val": {
+      "images": 23,
+      "negatives": 0,
+      "objects": 23,
+      "groups": 1
+    },
+    "robot_detection/train": {
+      "images": 49,
+      "negatives": 0,
+      "objects": 49,
+      "groups": 1
+    },
+    "roco_small/test": {
+      "images": 14,
+      "negatives": 0,
+      "objects": 89,
+      "groups": 1
+    },
+    "roco_small/train": {
+      "images": 70,
+      "negatives": 0,
+      "objects": 390,
+      "groups": 4
+    },
+    "roco_small/val": {
+      "images": 24,
+      "negatives": 0,
+      "objects": 134,
+      "groups": 2
+    }
+  },
+  "box_size_pixels": {
+    "width": {
+      "min": 0.8025687151109651,
+      "median": 53.78804788469185,
+      "max": 571.73632
+    },
+    "height": {
+      "min": 0.8025687151110787,
+      "median": 67.82008573368921,
+      "max": 639.6382813380732
+    }
+  },
+  "profile": "full_custom",
+  "seed": 42,
+  "image_size": 640,
+  "images": 1000,
+  "objects": 2132,
+  "targets": {
+    "train": 700,
+    "val": 200,
+    "test": 100
+  },
+  "sampling": {
+    "custom": {
+      "1": {
+        "available": 238,
+        "target": 238,
+        "selected": 238
+      }
+    },
+    "robot_detection": {
+      "1": {
+        "available": 49,
+        "target": 49,
+        "selected": 49
+      }
+    },
+    "robocup_msl": {
+      "1": {
+        "available": 1297,
+        "target": 70,
+        "selected": 70
+      },
+      "2": {
+        "available": 1297,
+        "target": 70,
+        "selected": 70
+      },
+      "3": {
+        "available": 1297,
+        "target": 70,
+        "selected": 70
+      },
+      "4": {
+        "available": 1298,
+        "target": 70,
+        "selected": 70
+      }
+    },
+    "robomaster": {
+      "1": {
+        "available": 3499,
+        "target": 20,
+        "selected": 20
+      },
+      "2": {
+        "available": 3499,
+        "target": 20,
+        "selected": 20
+      },
+      "3": {
+        "available": 3499,
+        "target": 20,
+        "selected": 20
+      },
+      "4": {
+        "available": 3499,
+        "target": 20,
+        "selected": 20
+      },
+      "5": {
+        "available": 3499,
+        "target": 20,
+        "selected": 20
+      }
+    },
+    "roco_small": {
+      "1": {
+        "available": 2120,
+        "target": 36,
+        "selected": 36
+      },
+      "2": {
+        "available": 2121,
+        "target": 36,
+        "selected": 36
+      },
+      "3": {
+        "available": 2121,
+        "target": 36,
+        "selected": 36
+      }
+    },
+    "oist": {
+      "1": {
+        "available": 59,
+        "target": 30,
+        "selected": 30
+      },
+      "2": {
+        "available": 59,
+        "target": 30,
+        "selected": 30
+      },
+      "3": {
+        "available": 59,
+        "target": 30,
+        "selected": 30
+      }
+    },
+    "negative": {
+      "Background": {
+        "available": 119,
+        "target": 45,
+        "selected": 45
+      },
+      "Ballons": {
+        "available": 1423,
+        "target": 45,
+        "selected": 45
+      },
+      "Coco": {
+        "available": 6487,
+        "target": 45,
+        "selected": 45
+      }
+    }
+  },
+  "attempted": {
+    "custom": 238,
+    "robot_detection": 49,
+    "robocup_msl": 290,
+    "robomaster": 104,
+    "roco_small": 110,
+    "oist": 90,
+    "negative": 135
+  },
+  "issue_counts": {
+    "no_robot_label": 1507,
+    "missing_label": 573,
+    "negative_has_robot": 1,
+    "similar_kept": 36,
+    "invalid_frame": 8,
+    "similar_replaced": 4,
+    "same_file_sha256": 1,
+    "same_original_frame": 3
+  },
+  "augmentation": {
+    "base_dataset": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset_builder\\output\\yolo_1000_full_custom_640",
+    "image_ids": [
+      239,
+      865
+    ],
+    "seed": 42,
+    "absolute_angle_degrees": {
+      "default": [
+        8,
+        22
+      ],
+      "roco_small": [
+        12,
+        32
+      ]
+    },
+    "horizontal_flip_probability": 0.5,
+    "fit_entire_image": true,
+    "images": 627,
+    "split_counts": {
+      "train": 464,
+      "val": 104,
+      "test": 59
+    },
+    "mirrored": 305
+  }
+}

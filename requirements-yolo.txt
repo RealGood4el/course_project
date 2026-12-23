@@ -1,0 +1,3 @@
+-r requirements.txt
+# Version recorded in the final comparison experiment.
+ultralytics==8.4.250

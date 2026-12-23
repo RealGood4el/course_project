@@ -1,0 +1,763 @@
+{
+  "experiment": "41",
+  "baseline": "40",
+  "baseline_modes": {
+    "D": "D"
+  },
+  "baseline_settings": {
+    "D": {
+      "root": "D:\\Documents\\kursa4\\dataset",
+      "mode": "D",
+      "dilation": 1,
+      "negative_weight": 1.5,
+      "focal_gamma": 0.0,
+      "gaussian_sigma": 0.0,
+      "epochs": 100,
+      "batch_size": 4,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "patience": 100,
+      "workers": 0,
+      "threads": 6,
+      "seed": 42,
+      "score_threshold": 0.5,
+      "nms_threshold": 0.45,
+      "top_k": 100,
+      "output": "results\\D_exp40",
+      "image_size": 512,
+      "device": "cuda",
+      "amp": false,
+      "stem_channels": 16,
+      "stage_channels": [
+        24,
+        48,
+        64,
+        96
+      ],
+      "stage_blocks": [
+        2,
+        4,
+        8,
+        7
+      ],
+      "stage_dilations": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fusion_channels": 64,
+      "head_channels": 64,
+      "activation": "relu",
+      "decoupled_head": true,
+      "upsample_mode": "nearest",
+      "optimizer": "adamw",
+      "adam_betas": [
+        0.9,
+        0.999
+      ],
+      "adam_eps": 1e-08,
+      "offset_weight": 2.0,
+      "size_weight": 2.0,
+      "smooth_l1_beta": 1.0,
+      "hard_negative_fraction": 0.1,
+      "hard_negative_mix": 0.0,
+      "quality_target_mix": 0.0,
+      "architecture": "deep",
+      "stride": 8,
+      "grid_size": 64,
+      "bn_eps": 1e-05,
+      "bn_momentum": 0.1,
+      "requested_device": "cuda",
+      "parameters": 2198437,
+      "conv_layers": 52,
+      "torch_vision": "2.15.0+cu132",
+      "torch_version": "2.15.0+cu132",
+      "cuda_version": "13.2",
+      "gpu_name": "NVIDIA GeForce RTX 2060 SUPER"
+    }
+  },
+  "baseline_training": {
+    "D": {
+      "epochs": 100,
+      "best_epoch": 67,
+      "min_val_epoch": 25,
+      "min_val_loss": 0.6505916580299421,
+      "last_val_loss": 2.077473920075535,
+      "last_train_loss": 0.11692970933759435,
+      "best_ap50": 0.6395513718805891,
+      "best_precision": 0.22747893713545042,
+      "best_recall": 0.8087557603686636,
+      "best_f1": 0.35508345978755695,
+      "best_tp": 351.0,
+      "best_fp": 1192.0,
+      "best_fn": 83.0,
+      "best_gt": 434.0,
+      "minutes": 46.89117472166739,
+      "parameters": 2198437,
+      "conv_layers": 52,
+      "image_size": 512,
+      "grid_size": 64,
+      "device": "cuda",
+      "amp": false,
+      "optimizer": "adamw",
+      "train_peak_cuda_allocated_mib": 284.353515625,
+      "train_peak_cuda_reserved_mib": 356.0,
+      "val_peak_cuda_allocated_mib": 86.3505859375,
+      "val_peak_cuda_reserved_mib": 356.0
+    }
+  },
+  "validation_comparison": "unknown",
+  "notes": [
+    "Нет данных: by_model.",
+    "Нет данных: by_size.",
+    "Нет данных: by_source.",
+    "Сопоставимость разметки контрольной и текущей оценки не подтверждена.",
+    "Сравнение: D/exp41 ← D/exp40.",
+    "D ← D: negative_weight: 1.5 → 4.0.",
+    "D ← D: функции потерь различаются, абсолютные Loss не сопоставимы напрямую.",
+    "D/exp41: Q предварительная при отсутствии метаданных оценки.",
+    "D/exp41: нет пригодных данных для mean_iou. Веса не перенормированы."
+  ],
+  "training": {
+    "D": {
+      "epochs": 100,
+      "best_epoch": 63,
+      "min_val_epoch": 19,
+      "min_val_loss": 1.2643041517693183,
+      "last_val_loss": 6.119487576746527,
+      "last_train_loss": 0.20369253082178346,
+      "best_ap50": 0.661022572371787,
+      "best_precision": 0.5008103727714749,
+      "best_recall": 0.7119815668202765,
+      "best_f1": 0.588011417697431,
+      "best_tp": 309.0,
+      "best_fp": 308.0,
+      "best_fn": 125.0,
+      "best_gt": 434.0,
+      "minutes": 42.942848359975805,
+      "parameters": 2198437,
+      "conv_layers": 52,
+      "image_size": 512,
+      "grid_size": 64,
+      "device": "cuda",
+      "amp": false,
+      "optimizer": "adamw",
+      "train_peak_cuda_allocated_mib": 284.353515625,
+      "train_peak_cuda_reserved_mib": 356.0,
+      "val_peak_cuda_allocated_mib": 86.3505859375,
+      "val_peak_cuda_reserved_mib": 356.0
+    }
+  },
+  "settings": {
+    "D": {
+      "root": "D:\\Documents\\kursa4\\dataset",
+      "mode": "D",
+      "dilation": 1,
+      "negative_weight": 4.0,
+      "focal_gamma": 0.0,
+      "gaussian_sigma": 0.0,
+      "epochs": 100,
+      "batch_size": 4,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "patience": 100,
+      "workers": 0,
+      "threads": 6,
+      "seed": 42,
+      "score_threshold": 0.5,
+      "nms_threshold": 0.45,
+      "top_k": 100,
+      "output": "D:\\Documents\\kursa4\\results\\D_exp41",
+      "experiment": "41",
+      "quality": true,
+      "image_size": 512,
+      "device": "cuda",
+      "amp": false,
+      "stem_channels": 16,
+      "stage_channels": [
+        24,
+        48,
+        64,
+        96
+      ],
+      "stage_blocks": [
+        2,
+        4,
+        8,
+        7
+      ],
+      "stage_dilations": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fusion_channels": 64,
+      "head_channels": 64,
+      "activation": "relu",
+      "decoupled_head": true,
+      "upsample_mode": "nearest",
+      "optimizer": "adamw",
+      "adam_betas": [
+        0.9,
+        0.999
+      ],
+      "adam_eps": 1e-08,
+      "offset_weight": 2.0,
+      "size_weight": 2.0,
+      "smooth_l1_beta": 1.0,
+      "hard_negative_fraction": 0.1,
+      "hard_negative_mix": 0.8,
+      "quality_target_mix": 0.0,
+      "architecture": "deep",
+      "stride": 8,
+      "grid_size": 64,
+      "bn_eps": 1e-05,
+      "bn_momentum": 0.1,
+      "requested_device": "cuda",
+      "parameters": 2198437,
+      "conv_layers": 52,
+      "torch_vision": "2.15.0+cu132",
+      "torch_version": "2.15.0+cu132",
+      "cuda_version": "13.2",
+      "gpu_name": "NVIDIA GeForce RTX 2060 SUPER"
+    }
+  },
+  "detection": {
+    "D": {
+      "ap50": 0.661022572371787,
+      "precision": 0.5008103727714749,
+      "recall": 0.7119815668202765,
+      "f1": 0.588011417697431,
+      "tp": 309,
+      "fp": 308,
+      "fn": 125,
+      "gt": 434,
+      "images": 173,
+      "fp_per_image": 1.7803468208092486,
+      "fp_duplicate": 8,
+      "fp_partial_overlap": 107,
+      "fp_low_overlap": 193
+    }
+  },
+  "best_thresholds": {
+    "D": {
+      "mode": "D",
+      "score_threshold": 0.95,
+      "ap50": 0.661022572371787,
+      "precision": 0.8243243243243243,
+      "recall": 0.5622119815668203,
+      "f1": 0.6684931506849315,
+      "tp": 244,
+      "fp": 52,
+      "fn": 190,
+      "gt": 434
+    }
+  },
+  "localization": [],
+  "by_source": [
+    {
+      "mode": "D",
+      "source": "custom",
+      "images": 49,
+      "gt": 77,
+      "tp": 36,
+      "fp": 78,
+      "fn": 41,
+      "fp_per_image": 1.5918367346938775,
+      "precision": 0.3157894736842105,
+      "recall": 0.4675324675324675,
+      "f1": 0.3769633507853403,
+      "ap50": 0.3436881963070159
+    },
+    {
+      "mode": "D",
+      "source": "oist",
+      "images": 15,
+      "gt": 15,
+      "tp": 9,
+      "fp": 11,
+      "fn": 6,
+      "fp_per_image": 0.7333333333333333,
+      "precision": 0.45,
+      "recall": 0.6,
+      "f1": 0.5142857142857142,
+      "ap50": 0.511736716454625
+    },
+    {
+      "mode": "D",
+      "source": "robocup_msl",
+      "images": 60,
+      "gt": 200,
+      "tp": 143,
+      "fp": 101,
+      "fn": 57,
+      "fp_per_image": 1.6833333333333333,
+      "precision": 0.5860655737704918,
+      "recall": 0.715,
+      "f1": 0.6441441441441441,
+      "ap50": 0.6880859601800261
+    },
+    {
+      "mode": "D",
+      "source": "robomaster",
+      "images": 22,
+      "gt": 22,
+      "tp": 20,
+      "fp": 18,
+      "fn": 2,
+      "fp_per_image": 0.8181818181818182,
+      "precision": 0.5263157894736842,
+      "recall": 0.9090909090909091,
+      "f1": 0.6666666666666666,
+      "ap50": 0.8639222394000199
+    },
+    {
+      "mode": "D",
+      "source": "robot_detection",
+      "images": 7,
+      "gt": 7,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "fp_per_image": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "ap50": 1.0
+    },
+    {
+      "mode": "D",
+      "source": "roco_small",
+      "images": 20,
+      "gt": 113,
+      "tp": 94,
+      "fp": 100,
+      "fn": 19,
+      "fp_per_image": 5.0,
+      "precision": 0.4845360824742268,
+      "recall": 0.831858407079646,
+      "f1": 0.6123778501628665,
+      "ap50": 0.785731164319686
+    }
+  ],
+  "by_size": [],
+  "audit": null,
+  "delta": [
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "detection",
+      "metric": "ap50",
+      "baseline": 0.6395513718805891,
+      "current": 0.661022572371787,
+      "delta": 0.021471200491197884,
+      "delta_pp": 2.1471200491197884,
+      "relative_pct": 3.357228431558549
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "detection",
+      "metric": "precision",
+      "baseline": 0.22747893713545042,
+      "current": 0.5008103727714749,
+      "delta": 0.27333143563602447,
+      "delta_pp": 27.333143563602448,
+      "relative_pct": 120.15681059441191
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "detection",
+      "metric": "recall",
+      "baseline": 0.8087557603686636,
+      "current": 0.7119815668202765,
+      "delta": -0.09677419354838712,
+      "delta_pp": -9.677419354838712,
+      "relative_pct": -11.965811965811968
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "detection",
+      "metric": "f1",
+      "baseline": 0.35508345978755695,
+      "current": 0.588011417697431,
+      "delta": 0.23292795790987408,
+      "delta_pp": 23.29279579098741,
+      "relative_pct": 65.59808729171239
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "detection",
+      "metric": "tp",
+      "baseline": 351,
+      "current": 309,
+      "delta": -42,
+      "delta_pp": null,
+      "relative_pct": -11.965811965811966
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "detection",
+      "metric": "fp",
+      "baseline": 1192,
+      "current": 308,
+      "delta": -884,
+      "delta_pp": null,
+      "relative_pct": -74.16107382550335
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "detection",
+      "metric": "fn",
+      "baseline": 83,
+      "current": 125,
+      "delta": 42,
+      "delta_pp": null,
+      "relative_pct": 50.602409638554214
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "detection",
+      "metric": "fp_per_image",
+      "baseline": 6.890173410404624,
+      "current": 1.7803468208092486,
+      "delta": -5.109826589595375,
+      "delta_pp": null,
+      "relative_pct": -74.16107382550335
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "training",
+      "metric": "best_ap50",
+      "baseline": 0.6395513718805891,
+      "current": 0.661022572371787,
+      "delta": 0.021471200491197884,
+      "delta_pp": 2.1471200491197884,
+      "relative_pct": 3.357228431558549
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "training",
+      "metric": "min_val_loss",
+      "baseline": 0.6505916580299421,
+      "current": 1.2643041517693183,
+      "delta": 0.6137124937393762,
+      "delta_pp": null,
+      "relative_pct": 94.33144218260655
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "training",
+      "metric": "last_train_loss",
+      "baseline": 0.11692970933759435,
+      "current": 0.20369253082178346,
+      "delta": 0.08676282148418911,
+      "delta_pp": null,
+      "relative_pct": 74.2008356778612
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "training",
+      "metric": "last_val_loss",
+      "baseline": 2.077473920075535,
+      "current": 6.119487576746527,
+      "delta": 4.042013656670992,
+      "delta_pp": null,
+      "relative_pct": 194.56386997744008
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "training",
+      "metric": "minutes",
+      "baseline": 46.89117472166739,
+      "current": 42.942848359975805,
+      "delta": -3.948326361691585,
+      "delta_pp": null,
+      "relative_pct": -8.420190761113838
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "training",
+      "metric": "parameters",
+      "baseline": 2198437,
+      "current": 2198437,
+      "delta": 0,
+      "delta_pp": null,
+      "relative_pct": 0.0
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "training",
+      "metric": "conv_layers",
+      "baseline": 52,
+      "current": 52,
+      "delta": 0,
+      "delta_pp": null,
+      "relative_pct": 0.0
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "training",
+      "metric": "train_peak_cuda_allocated_mib",
+      "baseline": 284.353515625,
+      "current": 284.353515625,
+      "delta": 0.0,
+      "delta_pp": null,
+      "relative_pct": 0.0
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "training",
+      "metric": "val_peak_cuda_allocated_mib",
+      "baseline": 86.3505859375,
+      "current": 86.3505859375,
+      "delta": 0.0,
+      "delta_pp": null,
+      "relative_pct": 0.0
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "training",
+      "metric": "train_peak_cuda_reserved_mib",
+      "baseline": 356.0,
+      "current": 356.0,
+      "delta": 0.0,
+      "delta_pp": null,
+      "relative_pct": 0.0
+    },
+    {
+      "mode": "D",
+      "baseline_mode": "D",
+      "category": "training",
+      "metric": "val_peak_cuda_reserved_mib",
+      "baseline": 356.0,
+      "current": 356.0,
+      "delta": 0.0,
+      "delta_pp": null,
+      "relative_pct": 0.0
+    }
+  ],
+  "quality": {
+    "targets": {
+      "version": "1.0",
+      "score_threshold": 0.5,
+      "iou_threshold": 0.5,
+      "criteria": {
+        "ap50": {
+          "target": 0.7,
+          "weight": 0.25,
+          "direction": "max"
+        },
+        "precision": {
+          "target": 0.85,
+          "weight": 0.2,
+          "direction": "max"
+        },
+        "recall": {
+          "target": 0.85,
+          "weight": 0.2,
+          "direction": "max"
+        },
+        "mean_iou": {
+          "target": 0.75,
+          "weight": 0.1,
+          "direction": "max"
+        },
+        "custom_ap50": {
+          "target": 0.65,
+          "weight": 0.2,
+          "direction": "max"
+        },
+        "negative_fp_per_image": {
+          "target": 0.1,
+          "weight": 0.05,
+          "direction": "min"
+        }
+      }
+    },
+    "current": {
+      "D": {
+        "score": null,
+        "missing": [
+          "mean_iou"
+        ],
+        "targets_met": 0,
+        "negative_images": 3,
+        "provisional": true
+      }
+    },
+    "baseline": {
+      "D": {
+        "score": 69.0010164995732,
+        "missing": [],
+        "targets_met": 0,
+        "negative_images": 3,
+        "provisional": false
+      }
+    },
+    "comparison": [
+      {
+        "mode": "D",
+        "baseline_mode": "D",
+        "current": null,
+        "baseline": 69.0010164995732,
+        "delta_points": null,
+        "relative_pct": null
+      }
+    ],
+    "criteria": [
+      {
+        "experiment": "41",
+        "mode": "D",
+        "criterion": "ap50",
+        "actual": 0.661022572371787,
+        "target": 0.7,
+        "weight": 0.25,
+        "direction": "max",
+        "normalized": 0.9443179605311243,
+        "points": 23.607949013278105
+      },
+      {
+        "experiment": "41",
+        "mode": "D",
+        "criterion": "precision",
+        "actual": 0.5008103727714749,
+        "target": 0.85,
+        "weight": 0.2,
+        "direction": "max",
+        "normalized": 0.589188673848794,
+        "points": 11.783773476975881
+      },
+      {
+        "experiment": "41",
+        "mode": "D",
+        "criterion": "recall",
+        "actual": 0.7119815668202765,
+        "target": 0.85,
+        "weight": 0.2,
+        "direction": "max",
+        "normalized": 0.837625372729737,
+        "points": 16.752507454594742
+      },
+      {
+        "experiment": "41",
+        "mode": "D",
+        "criterion": "mean_iou",
+        "actual": null,
+        "target": 0.75,
+        "weight": 0.1,
+        "direction": "max",
+        "normalized": null,
+        "points": null
+      },
+      {
+        "experiment": "41",
+        "mode": "D",
+        "criterion": "custom_ap50",
+        "actual": 0.3436881963070159,
+        "target": 0.65,
+        "weight": 0.2,
+        "direction": "max",
+        "normalized": 0.528751071241563,
+        "points": 10.57502142483126
+      },
+      {
+        "experiment": "41",
+        "mode": "D",
+        "criterion": "negative_fp_per_image",
+        "actual": 4.0,
+        "target": 0.1,
+        "weight": 0.05,
+        "direction": "min",
+        "normalized": 0.025,
+        "points": 0.125
+      }
+    ],
+    "baseline_criteria": [
+      {
+        "experiment": "40",
+        "mode": "D",
+        "criterion": "ap50",
+        "actual": 0.6395513718805891,
+        "target": 0.7,
+        "weight": 0.25,
+        "direction": "max",
+        "normalized": 0.9136448169722702,
+        "points": 22.841120424306755
+      },
+      {
+        "experiment": "40",
+        "mode": "D",
+        "criterion": "precision",
+        "actual": 0.22747893713545042,
+        "target": 0.85,
+        "weight": 0.2,
+        "direction": "max",
+        "normalized": 0.2676222789828829,
+        "points": 5.352445579657657
+      },
+      {
+        "experiment": "40",
+        "mode": "D",
+        "criterion": "recall",
+        "actual": 0.8087557603686636,
+        "target": 0.85,
+        "weight": 0.2,
+        "direction": "max",
+        "normalized": 0.9514773651396042,
+        "points": 19.029547302792086
+      },
+      {
+        "experiment": "40",
+        "mode": "D",
+        "criterion": "mean_iou",
+        "actual": 0.6957256023853605,
+        "target": 0.75,
+        "weight": 0.1,
+        "direction": "max",
+        "normalized": 0.927634136513814,
+        "points": 9.27634136513814
+      },
+      {
+        "experiment": "40",
+        "mode": "D",
+        "criterion": "custom_ap50",
+        "actual": 0.4042695093995532,
+        "target": 0.65,
+        "weight": 0.2,
+        "direction": "max",
+        "normalized": 0.621953091383928,
+        "points": 12.43906182767856
+      },
+      {
+        "experiment": "40",
+        "mode": "D",
+        "criterion": "negative_fp_per_image",
+        "actual": 8.0,
+        "target": 0.1,
+        "weight": 0.05,
+        "direction": "min",
+        "normalized": 0.0125,
+        "points": 0.0625
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+custom: indexed 238 candidates
+robot_detection: indexed 49 candidates
+robocup_msl: indexed 5189 candidates
+robomaster: indexed 17495 candidates
+roco_small: indexed 6362 candidates
+oist: indexed 177 candidates
+negative: indexed 8029 candidates
+custom: selected 238 frames
+robot_detection: selected 49 frames
+robocup_msl: selected 280 frames
+robomaster: selected 100 frames
+roco_small: selected 108 frames
+oist: selected 90 frames
+negative: selected 135 frames
+Verified 1000 JPEG/YOLO pairs, 2132 boxes, splits {'train': 700, 'val': 200, 'test': 100}
+Augmented images 0000239 to 0000865 with seed 42.
+Verified 1000 JPEG/YOLO pairs and 2132 boxes after augmentation.

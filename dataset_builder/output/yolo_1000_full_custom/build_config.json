@@ -1,0 +1,176 @@
+{
+  "raw_root": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw",
+  "seed": 42,
+  "image_size": 640,
+  "jpeg_quality": 95,
+  "split_weights": {
+    "train": 70,
+    "val": 20,
+    "test": 10
+  },
+  "preview_per_source_split": 4,
+  "duplicates": {
+    "phash_distance": 5,
+    "mean_rgb_difference": 4.0,
+    "box_iou": 0.8
+  },
+  "sources": [
+    {
+      "name": "custom",
+      "root": "custom_dataset(main)",
+      "format": "yolo",
+      "classes": [
+        0
+      ],
+      "group_pattern": "^(robot_[0-9]+)_[0-9]+$",
+      "strategy": "all",
+      "quota": 238
+    },
+    {
+      "name": "robot_detection",
+      "root": "RobotDetection.v1i.yolov8",
+      "format": "yolo",
+      "classes": [
+        1
+      ],
+      "folders": [
+        "train",
+        "valid"
+      ],
+      "strategy": "all",
+      "group": "room",
+      "fixed_split": "train",
+      "quota": 49
+    },
+    {
+      "name": "robocup_msl",
+      "root": "Object-Detection-and-Datasets-yala/Object-Detection-and-Datasets-yala/Datasets",
+      "format": "robocup",
+      "classes": [
+        "robot",
+        "robot_rct"
+      ],
+      "yolo_classes": [
+        0,
+        6
+      ],
+      "folders": [
+        "2019",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "Frames",
+        "NuBot"
+      ],
+      "group_overrides": {
+        "2023/Angle 2": "2023/Bordeaux",
+        "2023/Bordeaux 1": "2023/Bordeaux",
+        "2023/Bordeaux 2": "2023/Bordeaux",
+        "2023/Bordeaux 3": "2023/Bordeaux",
+        "2023/Bordeaux 4": "2023/Bordeaux",
+        "2023/But": "2023/Bordeaux",
+        "2024/Set1": "2024/20231130",
+        "2024/Set2": "2024/20231130",
+        "2024/Set3": "2024/20231130",
+        "2024/Set4": "2024/20231130",
+        "2026/Incheon 2": "2026/Incheon"
+      },
+      "parts": 4,
+      "quota": 280
+    },
+    {
+      "name": "robomaster",
+      "root": "RoboMaster.v1-robov1.yolov8",
+      "format": "yolo",
+      "classes": [
+        0
+      ],
+      "folders": [
+        "train",
+        "valid",
+        "test"
+      ],
+      "roboflow": true,
+      "group_pattern": "^([a-z]*frame)[0-9]+$",
+      "parts": 5,
+      "quota": 100
+    },
+    {
+      "name": "roco_small",
+      "root": "ROCO_small.v2i.yolov8",
+      "format": "yolo",
+      "classes": [
+        2
+      ],
+      "folders": [
+        "train",
+        "valid",
+        "test"
+      ],
+      "roboflow": true,
+      "group_pattern": "^(.+_BO[0-9]+_[0-9]+)_[0-9]+$",
+      "parts": 3,
+      "quota": 108
+    },
+    {
+      "name": "oist",
+      "root": "smartphone-robot-object-detection-2.1.0",
+      "format": "coco",
+      "annotation": "labels.json",
+      "classes": [
+        "robot-front",
+        "robot-back"
+      ],
+      "group": "capture",
+      "fixed_split": "train",
+      "parts": 3,
+      "quota": 90
+    },
+    {
+      "name": "negative",
+      "root": "Object-Detection-and-Datasets-yala/Object-Detection-and-Datasets-yala/Datasets",
+      "format": "negative",
+      "exclude_classes": [
+        "robot",
+        "robot_rct"
+      ],
+      "categories": {
+        "Background": 45,
+        "Ballons": 45,
+        "Coco": 45
+      }
+    }
+  ],
+  "profile": "full_custom",
+  "source_roots": {
+    "custom": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\custom_dataset(main)",
+    "robot_detection": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\RobotDetection.v1i.yolov8",
+    "robocup_msl": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\Object-Detection-and-Datasets-yala\\Object-Detection-and-Datasets-yala\\Datasets",
+    "robomaster": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\RoboMaster.v1-robov1.yolov8",
+    "roco_small": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\ROCO_small.v2i.yolov8",
+    "oist": "D:\\Downloads\\dataset-root",
+    "negative": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset\\raw\\Object-Detection-and-Datasets-yala\\Object-Detection-and-Datasets-yala\\Datasets"
+  },
+  "augmentation": {
+    "base_dataset": "D:\\Documents\\Лабы по нейросетям\\kursa4\\dataset_builder\\output\\yolo_1000_full_custom_640",
+    "image_ids": [
+      239,
+      865
+    ],
+    "seed": 42,
+    "absolute_angle_degrees": {
+      "default": [
+        8,
+        22
+      ],
+      "roco_small": [
+        12,
+        32
+      ]
+    },
+    "horizontal_flip_probability": 0.5,
+    "fit_entire_image": true
+  }
+}

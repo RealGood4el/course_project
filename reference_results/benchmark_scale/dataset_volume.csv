@@ -1,0 +1,4 @@
+﻿split,images,unique_paths,image_file_bytes
+train,1818,1818,88636732
+val,173,173,7898030
+test,86,86,4011806

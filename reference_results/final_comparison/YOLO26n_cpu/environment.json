@@ -1,0 +1,13 @@
+{
+  "system": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "python": "3.12.14",
+  "torch": "2.15.0+cu132",
+  "ultralytics": "8.4.250",
+  "threads": 6,
+  "gpu": null,
+  "device": "cpu",
+  "checkpoint": "D:\\Documents\\kursa4\\runs\\detect\\results\\yolo26n_scratch\\weights\\best.pt",
+  "checkpoint_sha256": "21003455c8bb8554ab27046a3fabe9727b813568aa5561c0197f0a6bc6243f47",
+  "model_parameters": 2504190
+}

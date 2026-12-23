@@ -1,0 +1,25 @@
+{
+  "settings_path": "D:\\Documents\\kursa4\\results\\D_exp43\\settings.json",
+  "settings_sha256": "dd3a11f874f6945115f44d621606adc4efe15451702ec3cc9da5e661d458cfd2",
+  "images_csv_sha256": "e2738f7564e5de1b786b171072ebfde4f0198b5214ac1897dd0de62af99d7380",
+  "annotations_csv_sha256": "8457bc5bc21e1cfa7f124b14fd39978e81df55d5581bc972716aaecc89291237",
+  "annotation_and_image_csv_bytes": 1017528,
+  "root": "D:\\Documents\\kursa4\\dataset",
+  "device": "cuda",
+  "seed": 42,
+  "workers": 0,
+  "fractions": [
+    25,
+    50,
+    100
+  ],
+  "epochs": 3,
+  "threads": 6,
+  "amp": false,
+  "preparation": "CSV, annotations, subset, DataLoaders; no eager image decoding",
+  "ram": "OS process lifetime peak RSS/working set including imports, setup and epochs",
+  "vram": "PyTorch peak allocated/reserved across train and validation epochs",
+  "timing": "train and full fixed validation separately; full epoch excludes saving",
+  "selection": "nested random subsets without replacement; fixed seed",
+  "score_threshold": 0.5
+}

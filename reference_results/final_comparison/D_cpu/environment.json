@@ -1,0 +1,13 @@
+{
+  "system": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "python": "3.12.14",
+  "torch": "2.15.0+cu132",
+  "ultralytics": null,
+  "threads": 6,
+  "gpu": null,
+  "device": "cpu",
+  "checkpoint": "D:\\Documents\\kursa4\\results\\D_exp43\\best_model.pth",
+  "checkpoint_sha256": "e0729bebde418a6308dbeec0c8898de43b93fa4ab036beca383e657814207ccd",
+  "model_parameters": 2198437
+}
